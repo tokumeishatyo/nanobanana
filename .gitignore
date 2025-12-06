@@ -1,0 +1,17 @@
+# Python / App specific
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Local settings
+*.env
