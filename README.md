@@ -3,7 +3,7 @@
 Google Gemini API (Gemini 3 Pro) を利用した、MacOS用デスクトップ画像生成アプリケーションです。
 高画質・多機能な画像生成を、シンプルで使いやすいUIで提供します。
 
-<img width="600" alt="スクリーンショット" src="https://via.placeholder.com/600x400?text=App+Screenshot+Here">
+<img width="600" alt="スクリーンショット" src="./application.png">
 <!-- 必要に応じてスクリーンショット画像を配置してください -->
 
 ## 特徴
